@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#17191d"/>
+  <path d="M0 520h1200v180H0z" fill="#202329"/>
+  <text x="88" y="126" fill="#b9bbc0" font-family="Arial,sans-serif" font-size="24" letter-spacing="5">NLP · CUSTOMER INSIGHTS</text>
+  <text x="88" y="210" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="700">REVIEW ANALYSIS</text>
+  <text x="88" y="255" fill="#b9bbc0" font-family="Arial,sans-serif" font-size="25">From customer language to useful signals</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="100" y="345" width="270" height="130" rx="18" fill="#292d34" stroke="#4a4e56" stroke-width="2"/>
+    <text x="145" y="405" fill="#fff" font-size="22">CUSTOMER</text>
+    <text x="145" y="440" fill="#b9bbc0" font-size="22">REVIEWS</text>
+    <rect x="465" y="345" width="270" height="130" rx="18" fill="#f4c84a"/>
+    <text x="520" y="405" fill="#171717" font-size="22" font-weight="700">NLP</text>
+    <text x="520" y="440" fill="#171717" font-size="22">ANALYSIS</text>
+    <rect x="830" y="345" width="270" height="130" rx="18" fill="#292d34" stroke="#4a4e56" stroke-width="2"/>
+    <text x="885" y="405" fill="#fff" font-size="22">THEMES</text>
+    <text x="885" y="440" fill="#b9bbc0" font-size="22">SENTIMENT</text>
+  </g>
+  <g fill="none" stroke="#f4c84a" stroke-width="5">
+    <path d="M370 410h95m270 0h95"/>
+    <path d="m450 397 16 13-16 13m350-26 16 13-16 13"/>
+  </g>
+</svg>

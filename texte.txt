@@ -1,0 +1,470 @@
+Aswin Panengal | AI Engineer & Full-Stack Developer
+Skip to content
+Aswin
+close
+c
+l
+o
+s
+e
+Projects
+P
+r
+o
+j
+e
+c
+t
+s
+About
+A
+b
+o
+u
+t
+Contact
+C
+o
+n
+t
+a
+c
+t
+Skills
+S
+k
+i
+l
+l
+s
+Experience
+E
+x
+p
+e
+r
+i
+e
+n
+c
+e
+Freelance
+F
+r
+e
+e
+l
+a
+n
+c
+e
+World of Aswin
+W
+o
+r
+l
+d
+o
+f
+A
+s
+w
+i
+n
+aswinpanengal@gmail.com
+a
+s
+w
+i
+n
+p
+a
+n
+e
+n
+g
+a
+l
+@
+g
+m
+a
+i
+l
+.
+c
+o
+m
+const aswin = {
+  name: "Aswin Panengal",
+  role: "AI Engineer & Full-Stack Developer",
+  focus: ["RAG pipelines", "LLM agents", "AI apps"],
+  experience: [
+    { role: "Software Developer & AI Intern",
+      company: "JAKS & Associates", city: "Kochi",
+      since: "August 2026", status: "Current" },
+    { role: "Freelance Web Developer",
+      delivered: "Client websites", status: "Ongoing" }
+  ],
+  education: [
+    { degree: "Master of Computer Applications",
+      university: "Pondicherry University",
+      graduated: "April 2026", gpa: 7.3 },
+    { degree: "Bachelor of Computer Applications",
+      university: "Calicut University",
+      graduated: "April 2023", gpa: 6.5 }
+  ],
+  projects: {
+    SmartOps: "Multi-workspace AI, CSV + PDF",
+    ResumeLens: "Semantic recruitment & resume coaching",
+    CRIS: "Customer Retention Intelligence System"
+  },
+  skills: {
+    "AI & Machine Learning": ["LLMs", "Generative AI",
+      "RAG", "Agentic Workflows", "LangChain", "LangGraph",
+      "Prompt Engineering", "Sentence Transformers", "RAGAS"],
+    "Languages & Frameworks": ["Python", "TypeScript",
+      "FastAPI", "Django", "React", "Next.js",
+      "Tailwind CSS", "RESTful APIs"],
+    "Tools, Databases & Cloud": ["PostgreSQL", "SQL",
+      "Qdrant", "ChromaDB", "Pandas", "NumPy",
+      "Scikit-learn", "Docker", "Git & GitHub",
+      "Playwright", "Cloudflare", "Vercel"]
+  },
+  services: ["Landing pages", "Portfolios",
+    "Automation", "AI-powered web apps"],
+  email: "aswinpanengal@gmail.com",
+  github: "https://github.com/aswin-panengal",
+  linkedin: "https://www.linkedin.com/in/aswinpanengal/",
+  instagram: "https://www.instagram.com/aswinpanengal/",
+  world: { name: "World of Aswin", status: "Playable foundation at /world",
+    concept: "A future game or 3D walkthrough" }
+};
+
+export default function Portfolio() {
+  return <main>
+    <header><h1>{aswin.name}</h1><p>{aswin.role}</p></header>
+    <section><h2>Experience</h2>
+      {aswin.experience.map(job => <article key={job.role}>
+        <h3>{job.role}</h3><p>{job.company || job.delivered}</p>
+        <small>{job.status}</small>
+      </article>)}
+    </section>
+    <section><h2>Education</h2>
+      {aswin.education.map(study => <article key={study.degree}>
+        <h3>{study.degree}</h3><p>{study.university}</p>
+        <small>{study.graduated} / GPA {study.gpa}</small>
+      </article>)}
+    </section>
+    <section><h2>Projects</h2>
+      {Object.entries(aswin.projects).map(([name, detail]) =>
+        <article key={name}><h3>{name}</h3><p>{detail}</p></article>)}
+    </section>
+    <section><h2>Tech Stack</h2>
+      {Object.entries(aswin.skills).map(([category, tools]) =>
+        <div key={category}><h3>{category}</h3><p>{tools.join(", ")}</p></div>)}
+    </section>
+    <section><h2>Freelance with Aswin</h2>
+      <p>{aswin.services.join(" / ")}</p>
+    </section>
+    <footer><a href={"mailto:" + aswin.email}>Let's talk.</a></footer>
+  </main>;
+}
+S
+O
+F
+T
+W
+A
+R
+E
+E
+N
+G
+I
+N
+E
+E
+R
+©2026
+{{
+/AI & FULL-STACK DEVELOPMENT
+}}
+Hi, I'm
+Aswin.
+AI Engineer
+& Full-Stack Developer.
+Currently at
+JAKS & Associates
+Software Developer & AI Intern
+Kochi, India
+I build
+RAG pipelines
+and
+automate repetitive workflows
+, saving hours of manual work.
+Explore projects
+Explore
+projects
+Tech Stack
+The tools behind
+my work.
+AI & Machine Learning
+RAG Pipelines, Embeddings & Semantic Search, Evaluation
+LLMs
+Generative AI
+RAG
+Agentic Workflows
+LangChain
+LangGraph
+Prompt Engineering
+Sentence Transformers
+RAGAS
+Languages & Frameworks
+REST API Design, LLM Integration, Full-Stack Builds
+Python
+TypeScript
+FastAPI
+Django
+React
+Next.js
+Tailwind CSS
+RESTful APIs
+Tools, Databases & Cloud
+Predictive Modeling, Data Processing, Deployment
+PostgreSQL
+SQL
+Qdrant
+ChromaDB
+Pandas
+NumPy
+Scikit-learn
+Docker
+Git & GitHub
+Playwright
+Cloudflare
+Vercel
+Featured
+Projects
+GitHub
+GitHub
+Independent projects and professional work. Open a folder to explore a project or case study.
+Workflow Automation
+Case study overview
+JAKS & Associates
+From requirements
+to deployment.
+An anonymized case study
+Workflow Automation
+Role, process & impact
+Workflow Automation
+JAKS & Associates · Case study
+Read case study
+SmartOps
+Project overview
+SmartOps
+Details & source
+SmartOps
+Dual-engine AI workspace
+View project
+ResumeLens
+Project overview
+ResumeLens
+Details & source
+ResumeLens
+Semantic recruitment
+View project
+CRIS
+Project overview
+CRIS
+Details & source
+CRIS
+Predictive analytics
+View project
+Project details
+Workflow Automation
+JAKS & Associates · Professional case study
+From a recurring manual task to a deployed web application. I handled the project end to end, from gathering requirements and finding a solution to implementation and deployment.
+Role
+Software Developer & AI Intern
+Ownership
+Requirements to deployment
+Stack
+Python · Django · MySQL
+Hosting
+Hostinger VPS
+An anonymized account of my work at JAKS & Associates. The application name, client identity, and business-specific details are withheld.
+The challenge
+A recurring internal workflow required hours of repetitive manual work each month. The goal was to reduce that effort with a reliable web application while keeping people in control of the result.
+My approach
+Gather requirements
+Collected requirements and clarified the repetitive manual work the application needed to address.
+Design the solution
+Translated those requirements into a practical web application, with a clear approach to automating the recurring work.
+Build the application
+Implemented the application using Python and Django with a MySQL database, taking the requirements through to a working solution.
+Deploy
+Deployed the application on a Hostinger VPS so the team could use it in their everyday work.
+The impact
+The team moved from hours of manual processing to a workflow completed in minutes, freeing time for review and decisions.
+Before · per month
+~60 hours
+After · per month
+~10 minutes
+Approximate times, based on the team's estimates.
+SmartOps
+Dual-engine AI workspace
+Inside SmartOps
+Inside
+SmartOps
+A multi-workspace AI platform using LangGraph state routing for deterministic CSV analysis and semantic PDF retrieval.
+FastAPI
+Next.js 14
+TypeScript
+LangGraph
+Qdrant
+Pandas
+Gemini API
+Docker
+Live app
+Live
+app
+Source
+Source
+Architecture walkthrough
+Architecture
+walkthrough
+CSV data
+CSV
+data
+PDF document
+PDF
+document
+Structured data
+LangGraph
+Context-aware state router
+Pandas engine
+Deterministic calculations
+Qdrant + RAG
+Semantic retrieval
+Calculations execute locally through Python for reliable numerical computation.
+A unified, session-isolated workspace that intelligently orchestrates queries between a Pandas-driven calculation sandbox and an unstructured PDF semantic search pipeline. Features stateful multi-session memory to prevent data leakage, automatic token-safe summarization, and a containerized FastAPI backend deployed via Docker and Render, alongside a Next.js 14 frontend.
+Session isolation: parallel isolated document workspaces without data leakage.
+Deployment: Vercel frontend, Docker and Render backend, Qdrant Cloud.
+ResumeLens
+Semantic recruitment
+Project details
+Project
+details
+An AI-powered placement platform for automated resume coaching and smart candidate matching
+Python
+Django
+Gemini API
+RAG
+Sentence Transformers
+ChromaDB
+40% reduction in token usage
+Source
+Source
+Watch demo
+Watch
+demo
+ResumeLens is an AI-powered recruitment platform that revolutionizes university placements using semantic vector matching and generative AI coaching. Built with Django, ChromaDB, and Google Gemini, it provides students with actionable resume feedback while equipping recruiters with a powerful 'Chat with Resume' RAG interface to instantly discover top talent.
+Screening time reduced from hours to under 30 seconds.
+CRIS
+Predictive analytics
+Project details
+Project
+details
+Customer Retention Intelligence System for predicting churn.
+Python
+Pandas
+Scikit-learn
+Random Forest
+SMOTE
+Streamlit
+79% recall for high-risk customer detection
+Source
+Source
+An end-to-end predictive analytics engine that identifies at-risk customers using Random Forest classification. By implementing SMOTE to handle class imbalance and fine-tuning decision thresholds, the system delivers a 94% accuracy rate, allowing businesses to execute proactive retention strategies before churn occurs.
+Supports proactive customer retention strategies.
+Experience.
+Current work.
+Back to the foundations.
+Current role
+August 2026 – Present
+Software Developer
+& AI Intern
+JAKS & Associates
+Kochi
+Working in software development and AI as an intern at JAKS & Associates in Kochi.
+Ongoing
+Freelance Web Developer
+Client projects
+Built and delivered websites for clients. Currently working on freelance projects.
+2024 – 2026
+Master of Computer Applications
+Pondicherry University
+Graduated April 2026 / GPA 7.3
+September 2023 – March 2024
+Data Science Intern
+AI Variant
+Remote
+Completed a six-month data science internship.
+2020 – 2023
+Bachelor of Computer Applications
+Calicut University
+GPA 6.5
+Let's talk.
+Whether it's a full-time role or a freelance project, my inbox is open.
+aswinpanengal@gmail.com
+aswinpanengal@gmail.com
+LinkedIn
+LinkedIn
+GitHub
+GitHub
+Instagram
+Instagram
+Upwork
+Upwork
+Your name
+Email address
+What do you have in mind?
+Create email draft
+Create
+email
+draft
+Email Aswin directly
+Aswin.
+AI Engineer &
+Full-Stack Developer.
+Explore
+About
+About
+Skills
+Skills
+Projects
+Projects
+Experience
+Experience
+Freelance
+Freelance
+World of Aswin
+World
+of
+Aswin
+Contact
+Contact
+Get in touch
+aswinpanengal@gmail.com
+aswinpanengal@gmail.com
+©
+2026
+Aswin Panengal
+·
+Privacy
+See you around.
+Back to top
+105 original illustrated Bengaluru Church Street pedestrians facing toward the viewer: children with toys, students, workers and older people with walking sticks. Mostly modern casual clothes, with sarees, kurtas and other traditional Indian dress, varied expressions, phones and headphones. Aswin stands still among them, clean-shaven, hands in pockets, in a black shirt and loose black trousers. His glasses and sneakers are yellow. People pass in front of him.
+ASWIN.
+Finally, some traffic on my website.

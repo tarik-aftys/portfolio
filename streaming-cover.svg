@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#17191d"/>
+  <path d="M0 520h1200v180H0z" fill="#202329"/>
+  <text x="88" y="126" fill="#b9bbc0" font-family="Arial,sans-serif" font-size="24" letter-spacing="5">REAL-TIME · DATAOPS</text>
+  <text x="88" y="210" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="700">STREAMING</text>
+  <text x="88" y="255" fill="#b9bbc0" font-family="Arial,sans-serif" font-size="25">Kafka + PySpark Structured Streaming</text>
+  <g fill="none" stroke="#f4c84a" stroke-width="5">
+    <path d="M190 395h250m70 0h180m70 0h180"/>
+    <path d="m425 382 16 13-16 13m484-26 16 13-16 13"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="88" y="340" width="190" height="110" rx="16" fill="#292d34" stroke="#4a4e56" stroke-width="2"/>
+    <text x="183" y="405" fill="#fff" font-size="22">TRANSACTIONS</text>
+    <rect x="440" y="340" width="210" height="110" rx="16" fill="#f4c84a"/>
+    <text x="545" y="405" fill="#171717" font-size="25" font-weight="700">KAFKA</text>
+    <rect x="760" y="340" width="210" height="110" rx="16" fill="#292d34" stroke="#4a4e56" stroke-width="2"/>
+    <text x="865" y="405" fill="#fff" font-size="22">PYSPARK</text>
+    <rect x="990" y="340" width="140" height="110" rx="16" fill="#292d34" stroke="#4a4e56" stroke-width="2"/>
+    <text x="1060" y="405" fill="#fff" font-size="18">METRICS</text>
+  </g>
+</svg>
