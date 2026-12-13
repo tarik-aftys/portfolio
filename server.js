@@ -89,6 +89,6 @@ http.createServer((request, response) => {
     pathname.endsWith('/') ? path.join(filePath, 'index.html') : filePath,
     request.method,
   );
-}).listen(port, '127.0.0.1', () => {
-  console.log(`Portfolio preview available at http://127.0.0.1:${port}`);
+}).listen(port, '0.0.0.0', () => {
+  console.log(`Portfolio preview available at http://0.0.0.0:${port}`);
 });
